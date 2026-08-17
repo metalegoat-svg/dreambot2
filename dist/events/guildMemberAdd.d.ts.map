@@ -1,0 +1,1 @@
+{"version":3,"file":"guildMemberAdd.d.ts","sourceRoot":"","sources":["../../src/events/guildMemberAdd.ts"],"names":[],"mappings":"AACA,OAAO,EAAqB,KAAK,WAAW,EAAE,MAAM,YAAY,CAAC;AAEjE,OAAO,KAAK,OAAO,MAAM,oBAAoB,CAAC;AAmB9C,MAAM,CAAC,OAAO,OAAO,mBAAmB;IACvC,MAAM,EAAE,OAAO,CAAC;gBAEJ,MAAM,EAAE,OAAO;IAIrB,GAAG,CAAC,MAAM,EAAE,WAAW,GAAG,OAAO,CAAC,IAAI,CAAC;CAoL7C"}

@@ -1,0 +1,498 @@
+{
+  "version": 1,
+  "backupId": "1537152841691435009",
+  "sourceGuildId": "1409520512693964812",
+  "sourceGuildName": "Empire D'Elekdraco",
+  "createdAt": 1786556213368,
+  "members": [
+    {
+      "id": "1531979084475928636",
+      "roles": []
+    },
+    {
+      "id": "1406564092776546314",
+      "roles": [
+        {
+          "id": "1409522741870198837",
+          "name": "Grande garde ML",
+          "color": 16731392,
+          "permissions": "8864159127044095",
+          "hoist": true,
+          "mentionable": false,
+          "position": 18
+        },
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418318196309622934",
+          "name": "Baron (lv50)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 12
+        },
+        {
+          "id": "1491530822363385856",
+          "name": "Noblesse",
+          "color": 16747264,
+          "permissions": "8864158858600135",
+          "hoist": true,
+          "mentionable": false,
+          "position": 16
+        }
+      ]
+    },
+    {
+      "id": "318312854816161792",
+      "roles": []
+    },
+    {
+      "id": "1055251916566843432",
+      "roles": [
+        {
+          "id": "1409524192847728650",
+          "name": "Garde impériale",
+          "color": 11075839,
+          "permissions": "4070287075000007",
+          "hoist": true,
+          "mentionable": true,
+          "position": 13
+        },
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317056486412449",
+          "name": "Pèlerin (lv1)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 3
+        },
+        {
+          "id": "1491530822363385856",
+          "name": "Noblesse",
+          "color": 16747264,
+          "permissions": "8864158858600135",
+          "hoist": true,
+          "mentionable": false,
+          "position": 16
+        },
+        {
+          "id": "1491531277755744499",
+          "name": "Capitaine de la garde",
+          "color": 6095103,
+          "permissions": "8864158858608327",
+          "hoist": true,
+          "mentionable": true,
+          "position": 14
+        }
+      ]
+    },
+    {
+      "id": "1131962656614523002",
+      "roles": [
+        {
+          "id": "1409522741870198837",
+          "name": "Grande garde ML",
+          "color": 16731392,
+          "permissions": "8864159127044095",
+          "hoist": true,
+          "mentionable": false,
+          "position": 18
+        },
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1491530822363385856",
+          "name": "Noblesse",
+          "color": 16747264,
+          "permissions": "8864158858600135",
+          "hoist": true,
+          "mentionable": false,
+          "position": 16
+        }
+      ]
+    },
+    {
+      "id": "1142446044584624220",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317221490331758",
+          "name": "Sous-fifre (lv5)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "1147834315389018132",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        }
+      ]
+    },
+    {
+      "id": "1319337980556607529",
+      "roles": [
+        {
+          "id": "1409522142760009828",
+          "name": "L'Empereur",
+          "color": 16770560,
+          "permissions": "4360658820268031",
+          "hoist": true,
+          "mentionable": false,
+          "position": 20
+        },
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1491530822363385856",
+          "name": "Noblesse",
+          "color": 16747264,
+          "permissions": "8864158858600135",
+          "hoist": true,
+          "mentionable": false,
+          "position": 16
+        }
+      ]
+    },
+    {
+      "id": "1324012001197817877",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317476571123804",
+          "name": "Commerçant (lv15)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 6
+        },
+        {
+          "id": "1491531277755744499",
+          "name": "Capitaine de la garde",
+          "color": 6095103,
+          "permissions": "8864158858608327",
+          "hoist": true,
+          "mentionable": true,
+          "position": 14
+        }
+      ]
+    },
+    {
+      "id": "1338918825726312519",
+      "roles": [
+        {
+          "id": "1409524192847728650",
+          "name": "Garde impériale",
+          "color": 11075839,
+          "permissions": "4070287075000007",
+          "hoist": true,
+          "mentionable": true,
+          "position": 13
+        },
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317056486412449",
+          "name": "Pèlerin (lv1)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 3
+        },
+        {
+          "id": "1491530822363385856",
+          "name": "Noblesse",
+          "color": 16747264,
+          "permissions": "8864158858600135",
+          "hoist": true,
+          "mentionable": false,
+          "position": 16
+        },
+        {
+          "id": "1491531277755744499",
+          "name": "Capitaine de la garde",
+          "color": 6095103,
+          "permissions": "8864158858608327",
+          "hoist": true,
+          "mentionable": true,
+          "position": 14
+        }
+      ]
+    },
+    {
+      "id": "1340391526936608922",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317221490331758",
+          "name": "Sous-fifre (lv5)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "1349395797372043264",
+      "roles": [
+        {
+          "id": "1409524192847728650",
+          "name": "Garde impériale",
+          "color": 11075839,
+          "permissions": "4070287075000007",
+          "hoist": true,
+          "mentionable": true,
+          "position": 13
+        },
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317221490331758",
+          "name": "Sous-fifre (lv5)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 4
+        }
+      ]
+    },
+    {
+      "id": "1368986021554950144",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317330026467328",
+          "name": "Citoyen (lv10)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 5
+        }
+      ]
+    },
+    {
+      "id": "1393762229043597425",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        }
+      ]
+    },
+    {
+      "id": "1427695807376789615",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317330026467328",
+          "name": "Citoyen (lv10)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 5
+        },
+        {
+          "id": "1491530822363385856",
+          "name": "Noblesse",
+          "color": 16747264,
+          "permissions": "8864158858600135",
+          "hoist": true,
+          "mentionable": false,
+          "position": 16
+        }
+      ]
+    },
+    {
+      "id": "1450550514428284950",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1418317056486412449",
+          "name": "Pèlerin (lv1)",
+          "color": 37119,
+          "permissions": "0",
+          "hoist": true,
+          "mentionable": true,
+          "position": 3
+        }
+      ]
+    },
+    {
+      "id": "1482307404522590362",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        }
+      ]
+    },
+    {
+      "id": "1485562762339029033",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        }
+      ]
+    },
+    {
+      "id": "1487784501466763334",
+      "roles": [
+        {
+          "id": "1418316624259190938",
+          "name": "Peuple",
+          "color": 48127,
+          "permissions": "1201356076863041",
+          "hoist": false,
+          "mentionable": false,
+          "position": 2
+        },
+        {
+          "id": "1491530822363385856",
+          "name": "Noblesse",
+          "color": 16747264,
+          "permissions": "8864158858600135",
+          "hoist": true,
+          "mentionable": false,
+          "position": 16
+        },
+        {
+          "id": "1499872731070464052",
+          "name": "Chat impérial",
+          "color": 16777215,
+          "permissions": "4613688266850241",
+          "hoist": true,
+          "mentionable": true,
+          "position": 19
+        }
+      ]
+    }
+  ]
+}
